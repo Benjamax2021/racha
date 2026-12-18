@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d9480f">
+  <title>Racha</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+
+    <!-- Cabecera: nombre de la app y fecha de hoy -->
+    <header class="cabecera">
+      <p class="marca">Racha</p>
+      <h1 class="fecha" id="fecha-hoy">viernes, 18 de diciembre</h1>
+    </header>
+
+    <!-- Formulario para añadir un hábito -->
+    <section class="bloque" aria-labelledby="titulo-nuevo">
+      <h2 class="bloque-titulo" id="titulo-nuevo">Nuevo hábito</h2>
+
+      <form class="formulario" id="form-habito">
+        <label class="campo" for="nombre-habito">
+          <span class="campo-texto">Nombre</span>
+          <input type="text" id="nombre-habito" name="nombre"
+                 placeholder="Ej. Beber agua" maxlength="40" autocomplete="off" required>
+        </label>
+
+        <!-- Selector de emoji: 6 opciones -->
+        <fieldset class="emojis">
+          <legend class="campo-texto">Elige un emoji</legend>
+          <div class="emojis-lista">
+            <input type="radio" name="emoji" id="emoji-1" value="💧" checked>
+            <label for="emoji-1" aria-label="Gota de agua">💧</label>
+
+            <input type="radio" name="emoji" id="emoji-2" value="📚">
+            <label for="emoji-2" aria-label="Libros">📚</label>
+
+            <input type="radio" name="emoji" id="emoji-3" value="🏃">
+            <label for="emoji-3" aria-label="Correr">🏃</label>
+
+            <input type="radio" name="emoji" id="emoji-4" value="🧘">
+            <label for="emoji-4" aria-label="Meditar">🧘</label>
+
+            <input type="radio" name="emoji" id="emoji-5" value="🥗">
+            <label for="emoji-5" aria-label="Ensalada">🥗</label>
+
+            <input type="radio" name="emoji" id="emoji-6" value="😴">
+            <label for="emoji-6" aria-label="Dormir">😴</label>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="boton boton-principal">Añadir hábito</button>
+      </form>
+    </section>
+
+    <!-- Lista de hábitos (3 de ejemplo escritos a mano) -->
+    <section class="bloque" aria-labelledby="titulo-lista">
+      <h2 class="bloque-titulo" id="titulo-lista">Tus hábitos</h2>
+
+      <!-- Las tarjetas las crea app.js -->
+      <ul class="lista" id="lista-habitos"></ul>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
